@@ -1,0 +1,4 @@
+# Plain static HTML/CSS site — no framework, package manager or build step.
+# The site files live in the "Cutech " folder (note: the folder name ends with a space).
+[build]
+  publish = "Cutech "
