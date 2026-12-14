@@ -8,7 +8,7 @@ html {
     scroll-behavior: smooth;
 }
 header{
-background: purple;
+background-color: purple;
 border: 3px solid gold;
 box-shadow: 5px 5px 10px black;
 position: sticky;
@@ -294,6 +294,6 @@ footer{
     background: gold;
     color: black
 }
-@media (max-width: 768px;){
+@media (max-width: 768px){
     
 }
